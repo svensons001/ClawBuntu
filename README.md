@@ -4,6 +4,8 @@
 > This repository is a question, not a product. It exists to find out whether an
 > operating system built on **Kubuntu** and **OpenClaw** is something people
 > actually want to install — or whether the idea only sounds good on paper.
+>
+> **Discuss it → [Discussion #1](https://github.com/svensons001/ClawBuntu/discussions/1)**
 
 ---
 
@@ -50,8 +52,9 @@ So: **should this exist?**
   or a preconfigured VM image?
 - Which base: current Kubuntu LTS, or whatever is newest?
 
-Answer in the issue tracker, or tell me directly. A clear "no, not needed" is a
-useful answer too — then this repository stays a sketch and nothing more.
+Answer in [Discussion #1](https://github.com/svensons001/ClawBuntu/discussions/1),
+open an issue, or tell me directly. A clear "no, not needed" is a useful answer
+too — then this repository stays a sketch and nothing more.
 
 ## Status
 
