@@ -53,9 +53,14 @@ runs.
 ## What already exists
 
 Nothing here has to be invented first. Everything below already runs on my own
-machine and is public — and **all of it can be implemented in ClawBuntu if that
-is wanted**. What is missing is not the parts. What is missing is the decision
-to ship them as one system, and the people to do it.
+machine and is public. What is missing is not the parts. What is missing is the
+decision to ship them as one system, and the people to do it.
+
+**Everything goes in — eventually.** Not just the list below: everything we build
+and keep in our own repositories, the public ones and the private ones alike, is
+meant to end up in ClawBuntu, so that one system carries all of it instead of a
+pile of separate projects that each need their own setup. The list that follows
+is what is ready today. It is not the limit.
 
 - An agent platform with agents, plugins and skills, running as user services
   that start with the session — including a fork with a native voice pass
