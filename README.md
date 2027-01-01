@@ -1,5 +1,13 @@
 # ClawBuntu
 
+> **Supporters wanted — many of them.**
+> This cannot be built by one person. **We need many supporters who take part:**
+> with ideas, with criticism, with testing, with words, with code — with any kind
+> of help at all. You do not need a finished patch, a title or a job in IT to be
+> useful here. If the idea is right, it will only ship as a shared effort.
+>
+> **→ [Who I need](#who-i-need)**
+
 > **Is this wanted? Is it needed?**
 > This repository is a question, not a product. It exists to find out whether an
 > operating system built on **Kubuntu**, **OpenClaw**, **opencode** and **Obsidian**
