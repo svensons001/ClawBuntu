@@ -8,6 +8,11 @@
 >
 > **Discuss it → [Discussion #1](https://github.com/svensons001/ClawBuntu/discussions/1)**
 
+> **Language: English.**
+> Discussions, issues, pull requests and commit messages are written in English,
+> so that everyone can follow along. An idea posted in another language is fine
+> and welcome — the answer will be in English.
+
 ---
 
 ## The idea
@@ -73,8 +78,29 @@ So: **should this exist?**
 - Which base: current Kubuntu LTS, or whatever is newest?
 
 Answer in [Discussion #1](https://github.com/svensons001/ClawBuntu/discussions/1),
-open an issue, or tell me directly. A clear "no, not needed" is a useful answer
-too — then this repository stays a sketch and nothing more.
+open an issue, or tell me directly — in English, please. A clear "no, not needed"
+is a useful answer too; then this repository stays a sketch and nothing more.
+
+## Who I need
+
+Right now this is one person's idea, and one person cannot build an operating
+system. **If this is wanted, I need many more people** — for the work and for the
+thinking. Wherever you can help, you are welcome:
+
+- **Implementation** — people who actually build it: ISO remixing, packaging,
+  the installer and first-boot setup, KDE integration, the settings page,
+  testing on real hardware, and saying honestly when something does not work.
+- **Ideas and criticism** — people who say what is missing, what is wrong and
+  what should be left out. A well-argued "don't do this" is worth as much as a
+  patch.
+- **Other distributions and derivatives** — if you want to take the idea and
+  ship your own spin, remix or fork, do it. Nothing here is meant to stay the
+  only version, and I would rather see five honest attempts than one perfect
+  ISO that never ships.
+
+Translations, documentation, design and testing on hardware I do not own are
+just as welcome. You do not have to be a developer to be useful here — an
+opinion from someone who would actually use this counts.
 
 ## Status
 
@@ -83,6 +109,13 @@ Idea stage. No ISO, no packages, no build pipeline, no CI.
 If the answer turns out to be "yes, needed", the next steps would be small and
 verifiable: a remix script that adds the four parts to a stock Kubuntu ISO, one
 test VM, one documented install, one honest list of what breaks.
+
+## Contributing
+
+- Discussions, issues, pull requests and commits: **English**, please.
+- Small, verifiable steps beat big plans.
+- Say what you tried and what broke. That is more useful than a polished
+  description of what should work.
 
 ## License
 
