@@ -37,6 +37,33 @@ runs.
   memory. The vault is usable with or without the app; the files stay readable
   in any editor.
 
+## What already exists
+
+Nothing here has to be invented first. Everything below already runs on my own
+machine and is public — and **all of it can be implemented in ClawBuntu if that
+is wanted**. What is missing is not the parts. What is missing is the decision
+to ship them as one system, and the people to do it.
+
+- An agent platform with agents, plugins and skills, running as user services
+  that start with the session — including a fork with a native voice pass
+- A desktop chat and work surface beside the terminal agent, so one workspace
+  has two ways in: `opencode` in the shell, a GUI on the same files
+- An agent editor in the settings: model, mode, step budget, instructions and
+  permission rules per agent, plus a small utility model for titles, summaries
+  and compaction
+- A local model served by Ollama, with a 1M-token context kit and a LoRA that
+  gives a small local model a personal writing voice
+- Live context accounting: how full the window is, and when compaction hits
+- MCP bridges between the agent platform and the desktop over SSH — no open
+  ports to expose
+- A plain-Markdown vault for notes and memory, and the tooling around it
+- Optional companions: a phone bridge to a messenger app, encrypted
+  agent-to-agent chat between two installations
+
+Not all of it belongs in an ISO. Some of it is lab, some is a side project.
+**Which parts go in is exactly the kind of decision I would like to make with
+the people who would actually use it.**
+
 ## What it would look like
 
 - Kubuntu LTS base, KDE Plasma, English UI, normal Ubuntu updates
