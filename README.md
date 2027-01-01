@@ -1,5 +1,10 @@
 # ClawBuntu
 
+> **Where this is meant to go:** one long-term aim is a private foundation under
+> German law, called **Serenity**. The name **Serenity Lightning** is already a
+> registered word mark. None of it exists yet — no entity, no paperwork, no money
+> — so read it as an intention, not a promise.
+
 > **Supporters wanted — many of them.**
 > This cannot be built by one person. **We need many supporters who take part:**
 > with ideas, with criticism, with testing, with words, with code — with any kind
